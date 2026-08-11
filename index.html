@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projeto LETRAR - Letramento e Estudo de Terras Raras | Poços de Caldas</title>
+<meta name="description" content="Projeto de extensão do IFSULDEMINAS sobre a exploração de terras raras em Poços de Caldas: contexto geológico, riscos socioambientais e os 17 elementos.">
+<link rel="stylesheet" href="system.css">
+<link rel="stylesheet" href="letrar.css">
+</head>
+<body>
+
+<a class="skip-link t-body-sm" href="#conteudo" style="position:absolute;left:-999px;top:0;background:var(--color-elevated);color:var(--color-text-primary);padding:10px 16px;border-radius:0 0 8px 0;z-index:200;">Pular para o conteúdo</a>
+
+<header class="site-header">
+  <div class="container nav">
+    <div class="brand-cluster">
+      <span class="brand-logo is-placeholder" aria-label="Logotipo do IFSULDEMINAS  Campus Poços de Caldas (placeholder)">
+        <span class="brand-divider" aria-hidden="true"></span>
+      <span class="brand-logo">
+        <img src="unifal.jpg" alt="Emblema do projeto LETRAR  Letramento e Estudo de Terras Raras">
+      </span>
+      </span>
+      <span class="brand-divider" aria-hidden="true"></span>
+      <span class="brand-logo">
+        <img src="logo-letrar.jpg" alt="Emblema do projeto LETRAR  Letramento e Estudo de Terras Raras">
+      </span>
+      <span class="brand-names">
+        <span class="brand-name-main">LETRAR</span>
+        <span class="brand-name-sub">Unifal - Universidade Federal de Alfenas</span>
+      </span>
+    </div>
+
+    <button class="btn btn-secondary btn-icon menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+
+    <nav class="nav-links" id="navLinks" aria-label="Navegação principal">
+      <a class="nav-link" href="#contexto">Contexto</a>
+      <a class="nav-link" href="#riscos">Riscos</a>
+      <a class="nav-link" href="#elementos">Elementos</a>
+      <a class="btn btn-primary btn-sm" href="#elementos">Explorar a tabela</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Projeto Mais Ciência, Por favor - Unifal (Universidade Federal de Alfenas) em parceria com o IFSULDEMINAS Campus Poços de Caldas</span>
+        <h1 class="t-display">Sob o planalto vulcânico de Poços de Caldas, o Brasil disputa a corrida global por <em>terras raras</em></h1>
+        <p class="t-body-md hero-lede">O LETRAR traduz, em linguagem acessível, o que está em jogo na nova fronteira mineral do Sul de Minas: o potencial geológico e econômico da região, os riscos socioambientais documentados por pesquisadores e órgãos públicos, e a química por trás dos 17 elementos que movem a transição tecnológica mundial.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="#contexto">Entender o contexto</a>
+          <a class="btn btn-secondary btn-lg" href="#riscos">Ver os riscos</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-tile stat-sm" data-tone="info">
+            <div class="stat-head">
+              <span class="stat-eyebrow">Investido em projetos</span>
+            </div>
+            <span class="stat-value">R$ 5 bi+</span>
+            <span class="stat-foot">Colossus, Caldeira e Morro de Ferro somados</span>
+          </div>
+          <div class="stat-tile stat-sm" data-tone="warning">
+            <div class="stat-head">
+              <span class="stat-eyebrow">Nascentes sob risco</span>
+            </div>
+            <span class="stat-value">98</span>
+            <span class="stat-foot">No Aquífero Alcalino de Poços de Caldas</span>
+          </div>
+          <div class="stat-tile stat-sm" data-tone="success">
+            <div class="stat-head">
+              <span class="stat-eyebrow">Elementos estudados</span>
+            </div>
+            <span class="stat-value">17</span>
+            <span class="stat-foot">15 lantanídeos + escândio e ítrio</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="core-sample reveal" aria-hidden="true">
+        <div class="core-ruler">
+          <span>0 m</span><span>15 m</span><span>35 m</span><span>60 m</span><span>85 m</span>
+        </div>
+        <div class="core-strata">
+          <div class="core-band" data-rock="solo">
+            <div class="core-band-label">
+              <p class="t-label-sm">Solo laterítico</p>
+              <p class="t-body-sm">Cobertura superficial, alta umidade</p>
+            </div>
+          </div>
+          <div class="core-band" data-rock="argila">
+            <div class="core-band-label">
+              <p class="t-label-sm">Argila iônica</p>
+              <p class="t-body-sm">Camada de maior concentração de ETR</p>
+            </div>
+          </div>
+          <div class="core-band" data-rock="mineral">
+            <div class="core-band-label">
+              <p class="t-label-sm">Monazita &amp; bastnaesita</p>
+              <p class="t-body-sm">Minerais-fonte, associados a tório e urânio</p>
+            </div>
+          </div>
+          <div class="core-band" data-rock="fonolito">
+            <div class="core-band-label">
+              <p class="t-label-sm">Fonolito alcalino</p>
+              <p class="t-body-sm">Rocha vulcânica da caldeira, ~64 milhões de anos</p>
+            </div>
+          </div>
+          <div class="core-band" data-rock="nefelina">
+            <div class="core-band-label">
+              <p class="t-label-sm">Sienito nefelínico</p>
+              <p class="t-body-sm">Embasamento profundo do complexo alcalino</p>
+            </div>
+          </div>
+        </div>
+        <div class="core-caption">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contexto">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-kicker">01  Contexto</span>
+        <h2 class="t-headline-lg">Uma caldeira vulcânica virou um dos maiores depósitos de terras raras do planeta</h2>
+      </div>
+
+      <div class="context-layout">
+        <div class="context-copy reveal">
+          <p class="t-body-md">Poços de Caldas ocupa o interior de um complexo alcalino formado há cerca de 64 milhões de anos, um dos maiores maciços vulcânicos alcalinos do mundo. O intemperismo tropical, ao longo de milhões de anos, concentrou elementos de terras raras (ETR) em espessas camadas de argila iônica  o mesmo tipo de depósito, de baixo custo de extração, que hoje domina a produção chinesa. Estudos preliminares apontam teores entre os mais elevados já registrados globalmente.</p>
+          <p class="t-body-md">A região já viveu dois ciclos minerários distintos: a extração de bauxita e, entre as décadas de 1980 e 1990, a mineração de urânio conduzida pela INB (Indústrias Nucleares do Brasil) na mina de Caldas  hoje uma unidade em processo de descomissionamento. Esse histórico deixou infraestrutura, conhecimento geológico e também um passivo ambiental que volta ao debate agora.</p>
+          <p class="t-body-md">Com 163.742 habitantes segundo o Censo 2022, o município se tornou associado da Associação Brasileira dos Municípios Mineradores (AMIG Brasil) e é hoje tratado pelo Governo de Minas Gerais como um polo estratégico de minerais críticos, essenciais para veículos elétricos, energia eólica, eletrônicos e cadeias de defesa e tecnologia.</p>
+
+          <div class="project-list">
+            <div class="project-row">
+              <span class="chip" data-tone="info">Projeto Colossus</span>
+              <span><span class="project-name">Viridis Mineração e Minerais</span><br><span class="project-meta">Investimento anunciado de R$ 1,35 bi · até 700 empregos previstos</span></span>
+              <span class="badge-dot" data-tone="info" aria-hidden="true"></span>
+            </div>
+            <div class="project-row">
+              <span class="chip" data-tone="warning">Projeto Caldeira</span>
+              <span><span class="project-name">Meteoric Resources (Meteoric Caldeira Mineração)</span><br><span class="project-meta">R$ 2,2 bi · Licença de Instalação protocolada em março de 2026</span></span>
+              <span class="badge-dot" data-tone="warning" aria-hidden="true"></span>
+            </div>
+            <div class="project-row">
+              <span class="chip" data-tone="success">Morro de Ferro</span>
+              <span><span class="project-name">Mineração Terras Raras S.A. / Power Minerals Brasil</span><br><span class="project-meta">Projeto histórico retomado após aquisição em 2026</span></span>
+              <span class="badge-dot" data-tone="success" aria-hidden="true"></span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="surface reveal" style="padding: var(--space-6);">
+          <p class="card-eyebrow">Por que aqui, por que agora</p>
+          <div class="divider" style="margin-block: var(--space-4);"></div>
+          <ul class="stack-md" style="list-style:none; padding:0; margin:0;">
+            <li class="row" style="align-items:flex-start;">
+              <span class="badge-dot" aria-hidden="true" style="margin-top:7px;"></span>
+              <span class="t-body-sm">A demanda global por ETR cresce com a eletrificação de veículos, turbinas eólicas e eletrônicos de consumo.</span>
+            </li>
+            <li class="row" style="align-items:flex-start;">
+              <span class="badge-dot" data-tone="info" aria-hidden="true" style="margin-top:7px;"></span>
+              <span class="t-body-sm">O Brasil detém a segunda maior reserva mundial de terras raras, mas ainda não possui marco legal específico para o setor.</span>
+            </li>
+            <li class="row" style="align-items:flex-start;">
+              <span class="badge-dot" data-tone="success" aria-hidden="true" style="margin-top:7px;"></span>
+              <span class="t-body-sm">A concentração da produção mundial na China torna a diversificação de fontes uma prioridade geopolítica para EUA, UE e outros blocos.</span>
+            </li>
+            <li class="row" style="align-items:flex-start;">
+              <span class="badge-dot" data-tone="warning" aria-hidden="true" style="margin-top:7px;"></span>
+              <span class="t-body-sm">A discussão local é, em grande parte, sobre exportar matéria-prima ou desenvolver processamento e indústria no próprio Brasil.</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SEÇÃO 2  RISCOS ================= -->
+  <section class="section" id="riscos">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-kicker">02  Impactos e riscos</span>
+        <h2 class="t-headline-lg">O que está documentado sobre os riscos à água, à saúde e ao território</h2>
+        <p class="t-body-md" style="margin-top: var(--space-3);">A exploração de terras raras não é neutra. Pesquisadores, o Ministério Público Federal e movimentos sociais da região apontam riscos concretos  muitos deles ligados à geologia local, que associa os minérios de ETR a tório e urânio.</p>
+      </div>
+
+      <div class="risk-grid">
+        <article class="risk-card reveal" data-tone="info">
+          <span class="risk-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69s-5.5 6.14-5.5 10.31a5.5 5.5 0 0 0 11 0C17.5 8.83 12 2.69 12 2.69z"/></svg>
+          </span>
+          <h3 class="card-title">Recursos hídricos</h3>
+          <p class="card-body">As áreas de mineração incidem sobre a zona de recarga do Aquífero Alcalino de Poços de Caldas, que já enfrenta risco de escassez. Estudos técnicos citados pelo MPF preveem a supressão de até 98 nascentes e o possível rebaixamento do lençol freático pelas cavas de extração.</p>
+        </article>
+
+        <article class="risk-card reveal" data-tone="danger">
+          <span class="risk-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/></svg>
+          </span>
+          <h3 class="card-title">Radioatividade e rejeitos</h3>
+          <p class="card-body">A monazita e a bastnaesita da região podem conter tório e, em menor grau, urânio. Parte dos projetos fica a poucos quilômetros da antiga Unidade de Descomissionamento de Caldas (INB), incluindo barragens de rejeitos classificadas em nível de emergência. Órgãos como a ANSN afirmam que os teores estão abaixo do limite de isenção regulatório  um ponto ainda contestado por parte da comunidade científica local.</p>
+        </article>
+
+        <article class="risk-card reveal" data-tone="warning">
+          <span class="risk-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></svg>
+          </span>
+          <h3 class="card-title">Saúde pública</h3>
+          <p class="card-body">Pesquisadores apontam riscos de dispersão de poeira contaminada, emissão de radônio em depósitos radioativos e exposição a metais pesados, com potencial de causar problemas respiratórios e riscos radiológicos às comunidades vizinhas às áreas de lavra e processamento.</p>
+        </article>
+
+        <article class="risk-card reveal" data-tone="success">
+          <span class="risk-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 4 13c0-3 2-5 2-8 3 0 6 2 6 6 0-3 3-5 6-5 0 4-2 6-2 9a7 7 0 0 1-5 7Z"/></svg>
+          </span>
+          <h3 class="card-title">Fauna, flora e território</h3>
+          <p class="card-body">Parte dos empreendimentos avança sobre a zona de amortecimento de áreas de preservação, como o Santuário Ecológico da Pedra Branca. O órgão gestor local já rejeitou um dos projetos, e comunidades vizinhas questionam efeitos sobre agricultura, turismo e o cotidiano da população rural.</p>
+        </article>
+      </div>
+
+      <div class="balance-note reveal">
+        <span class="badge-dot" data-tone="info" aria-hidden="true"></span>
+        <p class="t-body-sm">Este é um tema em disputa. Órgãos técnicos como o IRD e a ANSN afirmam que os projetos analisados até agora estão dentro dos limites regulatórios de radioproteção; o MPF e movimentos como o MAM pedem estudos complementares antes da liberação das licenças, e o governo federal formou, em 2026, uma comitiva interministerial para reavaliar os impactos hídricos e radiológicos na região. O licenciamento segue em curso.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SEÇÃO 3  ELEMENTOS ================= -->
+  <section class="section" id="elementos">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-kicker">03  Os 17 elementos</span>
+        <h2 class="t-headline-lg">Do minério à tecnologia: conheça as terras raras em uma Tabela Interativa</h2>
+        <p class="t-body-md" style="margin-top: var(--space-3);">As "terras raras" são os 15 lantanídeos, mais o escândio e o ítrio, que costumam ocorrer nos mesmos depósitos. Toque em um elemento para ver seus principais usos.</p>
+      </div>
+
+      <div class="legend-row reveal">
+        <span class="legend-item"><span class="badge-dot" style="background-color: var(--color-info);"></span>Elementos do grupo (Sc, Y)</span>
+        <span class="legend-item"><span class="badge-dot" style="background-color: var(--color-primary);"></span>Lantanídeos leves</span>
+        <span class="legend-item"><span class="badge-dot" style="background-color: var(--color-success);"></span>Lantanídeos pesados</span>
+      </div>
+
+      <div class="element-grid reveal" id="elementGrid"></div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Modal de detalhe do elemento -->
+<div class="element-dialog" id="elementDialog" role="dialog" aria-modal="true" aria-labelledby="dialogSymbol">
+  <div class="element-dialog-panel">
+    <button class="btn btn-tertiary btn-icon btn-sm element-dialog-close" id="dialogClose" aria-label="Fechar">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <div class="element-dialog-head">
+      <span class="element-dialog-symbol" id="dialogSymbol">Ce</span>
+      <div>
+        <p class="card-title" id="dialogName">Cério</p>
+        <span class="chip" id="dialogNumber" data-tone="neutral">Z = 58</span>
+      </div>
+    </div>
+    <p class="card-body" id="dialogDesc">Descrição do elemento.</p>
+  </div>
+</div>
+
+ <section class="section" id="fontes">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-kicker">Referências</span>
+      <h2 class="t-headline-lg">Fontes das informações</h2>
+    </div>
+    <div class="context-layout">
+      <div class="context-copy reveal">
+        <p class="t-body-md">Ministério de Minas e Energia (MME) - Gov.br</p>
+        <p class="t-body-md">Congressional Research Service (CRS)</p>
+        <p class="t-body-md">CPRM - Serviço Geológico do Brasil</p>
+        <p class="t-body-md">CETESB - Companhia Ambiental do Estado de SP</p>
+        <p class="t-body-md">U.S. Environmental Protection Agency (EPA)</p>
+        <p class="t-body-md">Geology.com</p>
+        <p class="t-body-md">SciELO - Estudos Avançados (USP)</p>
+        <p class="t-body-md">ThoughtCo - Ciência e Tecnologia</p>
+        <p class="t-body-md">UNIFAL-MG - Site Oficial</p>
+        <p class="t-body-md">IBGE - Censo Demográfico 2022</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">
+          <span class="brand-logo">
+            <img src="logo-letrar.jpg" alt="Emblema do projeto LETRAR">
+          </span>
+          <span class="brand-names">
+            <span class="brand-name-main">LETRAR</span>
+            <span class="brand-name-sub">Letramento e Estudo de Terras Raras</span>
+          </span>
+        </div>
+        <p class="t-body-sm" style="max-width: 42ch;">Projeto de Letramento Científico da Unifal - Universidade Federal de Alfenas, em parceria com o IFSULDEMINAS - Campus Poços de Caldas dedicado a traduzir a ciência e os impactos da mineração de terras raras para a comunidade.</p>
+      </div>
+
+      <div>
+        <p class="card-eyebrow" style="margin-bottom: var(--space-3);">Navegar</p>
+        <nav class="footer-links" aria-label="Navegação do rodapé">
+          <a href="#contexto">Contexto regional</a>
+          <a href="#riscos">Riscos e impactos</a>
+          <a href="#elementos">Tabela de elementos</a>
+        </nav>
+      </div>
+
+      <div>
+        <p class="card-eyebrow" style="margin-bottom: var(--space-3);">Instituição</p>
+        <nav class="footer-links" aria-label="Links institucionais">
+          <span>Unifal - Universidade Federal de Alfenas</span>
+        </nav>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span class="t-body-sm t-muted">© 2026 Projeto LETRAR · Unifal</span>
+      <span class="footer-credit">Desenvolvido por <strong>David Carlos Miranda Delgado</strong></span>
+    </div>
+  </div>
+</footer>
+
+<a href="#conteudo" class="btn btn-primary btn-icon back-to-top" id="backToTop" aria-label="Voltar ao topo">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+</a>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- Menu mobile ---------- */
+  var toggle = document.getElementById("menuToggle");
+  var links = document.getElementById("navLinks");
+  if (toggle && links) {
+    toggle.addEventListener("click", function () {
+      var open = links.classList.toggle("is-open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    links.querySelectorAll("a").forEach(function (a) {
+      a.addEventListener("click", function () {
+        links.classList.remove("is-open");
+        toggle.setAttribute("aria-expanded", "false");
+      });
+    });
+  }
+
+  /* ---------- Reveal on scroll ---------- */
+  var revealEls = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -60px 0px" });
+    revealEls.forEach(function (el) { io.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add("is-visible"); });
+  }
+
+  /* ---------- Back to top ---------- */
+  var backToTop = document.getElementById("backToTop");
+  window.addEventListener("scroll", function () {
+    if (window.scrollY > 640) {
+      backToTop.classList.add("is-visible");
+    } else {
+      backToTop.classList.remove("is-visible");
+    }
+  }, { passive: true });
+
+  var ELEMENTS = [
+    { z: 21, sym: "Sc", name: "Escândio", group: "extra", desc: "Usado em ligas leves de alumínio-escândio para a indústria aeroespacial e em lâmpadas de haleto metálico de alta eficiência luminosa." },
+    { z: 39, sym: "Y", name: "Ítrio", group: "extra", desc: "Base de supercondutores cerâmicos (YBCO), granadas YAG usadas em lasers industriais e fósforos vermelhos em telas e LEDs." },
+    { z: 57, sym: "La", name: "Lantânio", group: "leve", desc: "Componente das baterias híbridas NíMH, catalisadores no refino de petróleo e lentes de câmeras de alto índice de refração." },
+    { z: 58, sym: "Ce", name: "Cério", group: "leve", desc: "O mais abundante dos ETR. Usado no polimento de vidro de precisão e em catalisadores automotivos que reduzem emissões." },
+    { z: 59, sym: "Pr", name: "Praseodímio", group: "leve", desc: "Combinado ao neodímio em ímãs permanentes de alto desempenho e usado em vidros e esmaltes com pigmentação amarela." },
+    { z: 60, sym: "Nd", name: "Neodímio", group: "leve", desc: "O ETR mais estratégico: forma os ímãs NdFeB, os mais potentes já produzidos, essenciais em motores elétricos e turbinas eólicas." },
+    { z: 61, sym: "Pm", name: "Promécio", group: "leve", desc: "Único lantanídeo praticamente sem isótopos estáveis, é radioativo e usado em fontes luminosas nucleares de nicho e pesquisa." },
+    { z: 62, sym: "Sm", name: "Samário", group: "leve", desc: "Forma ímãs samário-cobalto, resistentes a temperaturas extremas, usados em motores aeroespaciais e militares." },
+    { z: 63, sym: "Eu", name: "Európio", group: "pesado", desc: "Produz os fósforos vermelhos e azuis de telas e LEDs, além de ser usado como marca de segurança contra falsificação em cédulas." },
+    { z: 64, sym: "Gd", name: "Gadolínio", group: "pesado", desc: "Agente de contraste em exames de ressonância magnética (MRI) e material de blindagem contra nêutrons em reatores nucleares." },
+    { z: 65, sym: "Tb", name: "Térbio", group: "pesado", desc: "Fósforo verde em lâmpadas e telas, e componente de ligas magnetoestrictivas usadas em sensores e atuadores de precisão." },
+    { z: 66, sym: "Dy", name: "Disprósio", group: "pesado", desc: "Adicionado aos ímãs de neodímio para que resistam ao calor gerado em motores de veículos elétricos e turbinas eólicas." },
+    { z: 67, sym: "Ho", name: "Hólmio", group: "pesado", desc: "Componente dos ímãs artificiais mais fortes já produzidos em laboratório; também usado em lasers cirúrgicos e industriais." },
+    { z: 68, sym: "Er", name: "Érbio", group: "pesado", desc: "Essencial nos amplificadores de fibra óptica que sustentam as redes de telecomunicação de longa distância, e em lasers médicos." },
+    { z: 69, sym: "Tm", name: "Túlio", group: "pesado", desc: "Usado em fontes portáteis de raios X para inspeção sem eletricidade e em lasers de estado sólido de nicho." },
+    { z: 70, sym: "Yb", name: "Itérbio", group: "pesado", desc: "Base de relógios atômicos de altíssima precisão e de lasers de fibra usados em corte e soldagem industrial." },
+    { z: 71, sym: "Lu", name: "Lutécio", group: "pesado", desc: "Usado em cintiladores de equipamentos de PET (tomografia por emissão de pósitrons) e como catalisador no refino de petróleo." }
+  ];
+
+  var grid = document.getElementById("elementGrid");
+  var frag = document.createDocumentFragment();
+  ELEMENTS.forEach(function (el) {
+    var card = document.createElement("button");
+    card.type = "button";
+    card.className = "element-card";
+    card.setAttribute("data-group", el.group);
+    card.setAttribute("aria-haspopup", "dialog");
+    card.innerHTML =
+      '<span class="element-number">' + el.z + '</span>' +
+      '<span class="element-symbol">' + el.sym + '</span>' +
+      '<span class="element-name">' + el.name + '</span>';
+    card.addEventListener("click", function () { openDialog(el); });
+    frag.appendChild(card);
+  });
+  grid.appendChild(frag);
+
+  /* ---------- Modal ---------- */
+  var dialog = document.getElementById("elementDialog");
+  var dialogSymbol = document.getElementById("dialogSymbol");
+  var dialogName = document.getElementById("dialogName");
+  var dialogNumber = document.getElementById("dialogNumber");
+  var dialogDesc = document.getElementById("dialogDesc");
+  var dialogClose = document.getElementById("dialogClose");
+  var lastFocused = null;
+
+  function openDialog(el) {
+    dialogSymbol.textContent = el.sym;
+    dialogName.textContent = el.name;
+    dialogNumber.textContent = "Z = " + el.z;
+    dialogDesc.textContent = el.desc;
+    dialog.classList.add("is-open");
+    lastFocused = document.activeElement;
+    dialogClose.focus();
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeDialog() {
+    dialog.classList.remove("is-open");
+    document.body.style.overflow = "";
+    if (lastFocused) lastFocused.focus();
+  }
+
+  dialogClose.addEventListener("click", closeDialog);
+  dialog.addEventListener("click", function (e) {
+    if (e.target === dialog) closeDialog();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && dialog.classList.contains("is-open")) closeDialog();
+  });
+})();
+</script>
+  <div vw class="enabled">
+  <div vw-access-button class="active"></div>
+  <div vw-plugin-wrapper>
+    <div class="vw-plugin-top-wrapper"></div>
+  </div>
+</div>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>
+  new window.VLibras.Widget('https://vlibras.gov.br/app');
+</script>
+</body>
+</html>
